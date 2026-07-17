@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "951941082050",
+    "project_id": "moveandtrack-2602",
+    "storage_bucket": "moveandtrack-2602.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:951941082050:android:415612ded9732e81df845b",
+        "android_client_info": {
+          "package_name": "com.example.moveandtrack"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "951941082050-bjs2eqddmpllpnodu26q0cbvg50fmbrn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.moveandtrack",
+            "certificate_hash": "fe804ea4d9c5fe8fe3f27a1213ec1cb4d23434e3"
+          }
+        },
+        {
+          "client_id": "951941082050-vum5sioeb6qfu5ptevrs279a5a3lno80.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZGCYtk_rLdmj6YjjwFHA90I5RiFdKBmI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "951941082050-4kjidpflqsl3f5r9f9sjrp0hl5pl7rhr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

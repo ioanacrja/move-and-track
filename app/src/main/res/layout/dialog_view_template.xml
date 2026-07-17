@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/bg_dialog_rounded"
+    android:padding="20dp">
+
+    <!-- Header row: template name + Close -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/text_view_template_name"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:id="@+id/btn_minimize_workout_dialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="—"
+            android:textColor="#AAAAAA"
+            android:textSize="18sp"
+            android:padding="8dp"
+            android:layout_marginEnd="4dp"
+            android:visibility="gone"/>
+
+        <TextView
+            android:id="@+id/btn_close_view_dialog"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Close"
+            android:textColor="#45ba4b"
+            android:textSize="14sp"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+
+    <!-- Workout stopwatch (visible only during workout session) -->
+    <TextView
+        android:id="@+id/text_workout_stopwatch"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:text="00:00"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="14dp"/>
+
+    <!-- Pause / Resume button (visible only during workout session) -->
+    <TextView
+        android:id="@+id/btn_pause_resume_workout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="⏸  Pause"
+        android:textColor="#AAAAAA"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:padding="4dp"
+        android:layout_marginBottom="10dp"
+        android:visibility="gone"/>
+
+    <!-- Exercise list (scrollable) -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="12dp">
+
+        <LinearLayout
+            android:id="@+id/template_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+
+    </ScrollView>
+
+    <!-- Start Workout button (hidden once workout begins) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_start_workout_dialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Workout"
+        android:textColor="#FFFFFF"
+        app:backgroundTint="#45ba4b"/>
+
+    <!-- Add Exercise button (shown only in workout mode) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_add_exercise_workout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:text="Add Exercise"
+        android:textColor="#45ba4b"
+        android:layout_marginTop="8dp"
+        style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+        app:strokeColor="#45ba4b"/>
+
+    <!-- Finish button (shown only in workout mode) -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_finish_workout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:text="Finish"
+        android:textColor="#FFFFFF"
+        android:layout_marginTop="8dp"
+        app:backgroundTint="#F44336"/>
+
+</LinearLayout>

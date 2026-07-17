@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew assembleDebug)",
+      "Bash(keytool -list -v -keystore \"C:/Users/cirja/.android/debug.keystore\" -alias androiddebugkey -storepass android -keypass android)",
+      "Bash(\"C:/Program Files/Android/Android Studio/jbr/bin/keytool\" -list -v -keystore \"C:/Users/cirja/.android/debug.keystore\" -alias androiddebugkey -storepass android -keypass android)",
+      "Bash(xargs grep:*)",
+      "Bash(./gradlew --stop)",
+      "Bash(wmic OS:*)",
+      "Bash(powershell:*)",
+      "Bash(./gradlew :app:compileDebugKotlin)",
+      "Bash(./gradlew clean *)",
+      "Bash(./gradlew :app:assembleDebug)",
+      "Bash(./gradlew compileDebugKotlin)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\cirja\\\\AndroidStudioProjects\\\\MoveAndTrack\\\\app\\\\src\\\\main\\\\java\" -Recurse -Name)",
+      "Bash(Select-String -Pattern \"\\(ViewModel|Adapter|Model\\)\")",
+      "Bash(Select-String -Pattern \"\\(?i\\)\\(stat|nutrition|fitness\\)\")",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\cirja\\\\AndroidStudioProjects\\\\MoveAndTrack\\\\app\\\\src\\\\main\\\\java\\\\com\\\\example\\\\moveandtrack\" -Filter \"*.kt\" -Recurse)",
+      "Bash(Select-Object FullName)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\cirja\\\\AndroidStudioProjects\\\\MoveAndTrack\" -Recurse -Directory -ErrorAction SilentlyContinue)",
+      "Bash(Select-Object -First 20)"
+    ]
+  }
+}

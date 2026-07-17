@@ -1,0 +1,24 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Main App Theme -->
+    <style name="Theme.MoveAndTrack" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#222222</item>
+    </style>
+
+    <!-- Splash Theme -->
+    <style name="Theme.MoveAndTrack.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#222222</item>
+        <!-- Background of the splash screen -->
+        <item name="windowSplashScreenBackground">#222222</item>
+
+        <!-- Your logo -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_moveandtrack</item>
+
+        <!-- Rounded square background behind the logo -->
+        <item name="windowSplashScreenIconBackgroundColor">@color/black</item>
+
+        <!-- App theme after splash -->
+        <item name="postSplashScreenTheme">@style/Theme.MoveAndTrack</item>
+    </style>
+
+</resources>

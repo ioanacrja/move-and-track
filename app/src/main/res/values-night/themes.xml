@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Main App Theme for night mode -->
+    <style name="Theme.MoveAndTrack" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_screen_background</item>
+    </style>
+
+    <!-- Splash Theme for night mode -->
+    <style name="Theme.MoveAndTrack.Splash" parent="Theme.MoveAndTrack">
+        <item name="windowSplashScreenBackground">#222222</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/logo_moveandtrack</item>
+        <item name="windowSplashScreenIconBackgroundColor">#222222</item>
+        <item name="postSplashScreenTheme">@style/Theme.MoveAndTrack</item>
+    </style>
+
+</resources>
